@@ -6,6 +6,8 @@ Thunderbird is a fictional software product that's loosely based on actual softw
 
 This content was developed to show how a software company could use DITA content to meet their complex and varied needs.
 
+I want to own a thunderbird one day.
+
 There are DITA mechanisms built into the content to show how DITA provides value to an organization, such as incredibly efficient management of changes to text like company or product names. Feel free to test this by updating the text in the "Name to use" column in the [Product Name Variables](product-name-variables) topic.
 
 When you change the text in that column, such as the company name, the name will update in all documents that reference the company name.
