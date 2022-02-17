@@ -20,3 +20,7 @@ A cluster that is not properly configured is shown in yellow. A cluster that is 
 6.  Click **Close** to end the diagnostic session.
 
 
+**Related information**  
+
+[Cluster capacity reports]()
+

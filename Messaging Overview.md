@@ -2,7 +2,7 @@ Receiving and sending messages and notifications.
 
 ## Introduction
 
-The message manager in Mobile View 2.0 allows you to do the following:
+The message manager in MobileView allows you to do the following:
 
 -   Send messages
 -   Receive messages and notifications
@@ -14,11 +14,11 @@ The message manager in Mobile View 2.0 allows you to do the following:
 
 ## Sending Messages
 
-You can send a message to an individual contact or to a group of contacts in Mobile View 2.0. You can compose a message and then add one or more recipients or you can select one or more recipients and then compose your message. All messages are retained within ClusterStore.
+You can send a message to an individual contact or to a group of contacts in MobileView. You can compose a message and then add one or more recipients or you can select one or more recipients and then compose your message. All messages are retained within ClusterStore.
 
 ## Receiving Messages and Notifications
 
-You can receive messages from other Mobile View 2.0 users. You can also receive automated notifications regarding alerts or alarms associated with your project.
+You can receive messages from other MobileView users. You can also receive automated notifications regarding alerts or alarms associated with your project.
 
 ## Replying to Messages
 

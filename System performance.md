@@ -1,4 +1,4 @@
-Mobile View 2.0 reports on system performance.
+MobileView reports on system performance.
 
 The **System Performance Tab** provides a data view of your project's progress towards its targets. Using the **Data View** widget in the top right hand corner, you can manipulate the data stream:
 
@@ -7,7 +7,7 @@ The **System Performance Tab** provides a data view of your project's progress t
 
 You can use the real-time System Performance readings to better manage your project and subordinate tasks.
 
-![](85947200-82c1-11ec-b233-02428af3f0ec.png)
+![](22394cb0-795e-11ec-a8bc-02428af3f0ec.png)
 
 Monitoring **System Performance**
 

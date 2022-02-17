@@ -14,3 +14,7 @@ Hover your mouse over the health status icon to see the warning or error message
 |**There is no selection**|Your filter is empty. Select an option or turn off the filter.|
 |**The dates and times are invalid**|The time range is invalid. You might have set the start date and time after the end date and time, or the end date and time before the start date and time. Reconfigure your time range for the report.|
 
+**Related information**  
+
+[Generating data views]()
+

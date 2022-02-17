@@ -2,7 +2,7 @@ Create custom data views that provide analytics specific to the needs of your pr
 
 In the **Customize Views** page, you can query a range of different entities in order to analyze different aspects of your project and associated cluster activity. You can analyze the tasks, targets, and clusters associated with your project. This allows you to gain more powerful insights into the status and progress of your project.
 
-![](85118660-82c1-11ec-b233-02428af3f0ec.png)
+![](223c59f0-795e-11ec-a8bc-02428af3f0ec.png)
 
 There are a variety of existing data analysis tasks available for constructing your queries or you can develop your own. Once you have developed your custom data view, you can save, print, or export the results.
 

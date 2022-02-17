@@ -3,13 +3,13 @@
 
 ## Introduction
   - [Introduction to Thunderbird](Introduction-to-Thunderbird)
-  - [About Mobile View 2.0](About-Mobile-View-2.0)
+  - [About MobileView](About-MobileView)
     - [About this guide](About-this-guide)
-    - [How Mobile View 2.0 is organized](How-Mobile-View-2.0-is-organized)
+    - [How MobileView is organized](How-MobileView-is-organized)
 
 ## Getting Started
   - [StormCluster features and benefits](StormCluster-features-and-benefits)
-  - [Logging on to Mobile View 2.0](Logging-on-to-Mobile-View-2.0)
+  - [Logging on to MobileView](Logging-on-to-MobileView)
   - [Workspace environment](Workspace-environment)
   - [System performance](System-performance)
   - [System diagnostics](System-diagnostics)
@@ -26,5 +26,3 @@
   - [System notifications](System-notifications)
   - [Quick reference: data views](Quick-reference%3A-data-views)
   - [Quick reference: System health indicators](Quick-reference%3A-System-health-indicators)
-
-## [test topic](test-topic)

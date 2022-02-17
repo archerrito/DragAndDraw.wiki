@@ -2,7 +2,7 @@ To analyze your data and generate a data view, you must set the query filters, a
 
 Customized data views present your data based on the queries you create to analyze the tasks, clusters, and targets associated with your project.
 
-The maximum number of results you can receive in Mobile View 2.0 is 10,000. By default, the maximum number of results is 2,000. This value can be changed in the **Settings** menu within your **Account** page.
+The maximum number of results you can receive in MobileView is 10,000. By default, the maximum number of results is 2,000. This value can be changed in the **Settings** menu within your **Account** page.
 
 1.  To generate a data view:
 2.  Open an existing data analysis task in the **Entity Pane**, or create a new data analysis task in the **Query Pane**.
@@ -31,4 +31,8 @@ The maximum number of results you can receive in Mobile View 2.0 is 10,000. By d
 
     This will save your current query filter and report column settings.
 
+
+**Related information**  
+
+[Query warning messages]()
 

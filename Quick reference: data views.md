@@ -10,3 +10,7 @@ Use the data views to see different metrics about your project.
 |Processing speed|-   **System Performance** tab|
 |Response time|-   **Workspace** tab-   **System Performance** tab|
 
+**Related information**  
+
+[Cluster capacity reports]()
+

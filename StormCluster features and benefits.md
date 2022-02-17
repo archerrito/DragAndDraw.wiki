@@ -2,13 +2,15 @@ StormCluster components work together to give you the advanced cluster managemen
 
 <a id="section\_mtx\_smc\_rr"/>
 
-The Thunderbird StormCluster computing management solution combines powerful cluster management services with a simple-to-use, intuitive Mobile View 2.0 front-end application. The combination places control of the full resources of your computing infrastructure into the hands of your team members and it does so in a way the establishes, and sustains, the highest levels of security.
+The Thunderbird StormCluster computing management solution combines powerful cluster management services with a simple-to-use, intuitive MobileView front-end application. The combination places control of the full resources of your computing infrastructure into the hands of your team members and it does so in a way the establishes, and sustains, the highest levels of security.
+
+![](223b96a0-795e-11ec-a8bc-02428af3f0ec.jpg)
 
 <a id="section\_p1h\_jcz\_qr"/>
 
 ## Key StormCluster benefits
 
--   Maximum flexibility, maximum impact!
+-   Maximum flexibility
 
 -   Designed for extensibility
 
@@ -42,5 +44,5 @@ The Thunderbird StormCluster computing management solution combines powerful clu
 
 ## Component architecture delivers maximum scalability and flexibility
 
-StormCluster calls upon the ClusterView, ClusterAnalyzer, ClusterBalance, and ClusterControl components, which become a powerful workload manager for demanding, distributed high-performance computing environments. Not only is a complete set of workload management capabilities available, but the reporting benefits of ClusterControl, ClusterView, and ClusterAnalyzer work together to reduce cycle times and maximize productivity in mission critical environments. Equipped with Mobile View 2.0 mobile interface, your system administration team and designated system users can collaborate to coordinate their business priorities so that the overall effect is improved even more.
+StormCluster calls upon the ClusterView, ClusterAnalyzer, ClusterBalance, and ClusterControl components, which become a powerful workload manager for demanding, distributed high-performance computing environments. Not only is a complete set of workload management capabilities available, but the reporting benefits of ClusterControl, ClusterView, and ClusterAnalyzer work together to reduce cycle times and maximize productivity in mission critical environments. Equipped with MobileView mobile interface, your system administration team and designated system users can collaborate to coordinate their business priorities so that the overall effect is improved even more.
 

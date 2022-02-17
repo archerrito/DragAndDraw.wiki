@@ -8,5 +8,5 @@ The following notes and notices might appear in this guide:
 -   **Note**: Explains a special case or expands on an important point.
 -   **Important**: Points out critical information concerning a topic or step.
 -   **Caution**: Indicates that an action or step can cause loss of data, security problems, or performance issues.
--   <a id="about-id"/>**Warning**: Indicates that an action or step can result in physical harm or cause damage to hardware.
+-   **Warning**: Indicates that an action or step can result in physical harm or cause damage to hardware.
 

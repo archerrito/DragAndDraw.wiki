@@ -2,7 +2,7 @@ Reports the usage of all slots in the cluster.
 
 <a id="v5815406"/>
 
-<a id="v5827470"/>With the ClusterBalance capability provided by ClusterView and ClusterAnalyzer, implementation teams can:
+<a id="v5827470"/>With the cluster capacity capability provided by ClusterView and ClusterAnalyzer, implementation teams can:
 
 <a id="v5815408"/>
 
@@ -33,7 +33,7 @@ Reports the usage of all slots in the cluster.
     -   Refine job scheduling rules
 
 
-<a id="v5815418"/>Worksheets in the ClusterAnalyzer ClusterControl:
+<a id="v5815418"/>Worksheets in the ClusterAnalyzer Dashboard:
 
 <a id="v5815419"/>
 
@@ -57,4 +57,10 @@ Reports the usage of all slots in the cluster.
 
     <a id="v5815430"/>**Data**: Visualize average slots, average CPU usage, and average memory usage data by changing the values on the right.
 
+
+**Related information**  
+
+[Troubleshooting cluster reporting problems]()
+
+[Quick reference: data views]()
 
